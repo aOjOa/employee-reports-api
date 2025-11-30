@@ -1,7 +1,7 @@
 {
   "name": "employee-reports-server",
   "version": "1.0.0",
-  "description": "خادم تقارير الموظفين لتطبيق Flutter",
+  "description": "خادم تقارير الموظفين مع MongoDB",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "express": "^4.18.2",
-    "mysql2": "^3.6.0",
+    "mongodb": "^5.8.0",
     "cors": "^2.8.5",
     "bcrypt": "^5.1.0",
     "jsonwebtoken": "^9.0.2"
@@ -18,9 +18,6 @@
     "nodemon": "^3.0.1"
   },
   "engines": {
-    "node": ">=16.0.0"
-  },
-  "keywords": ["flutter", "mysql", "api", "reports"],
-  "author": "Your Name",
-  "license": "MIT"
+    "node": ">=18.0.0"
+  }
 }

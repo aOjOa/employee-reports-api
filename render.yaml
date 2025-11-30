@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: employee-reports-api
+    env: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        value: "your-super-secret-key-2024"
+      - key: MONGODB_URI
+        value: "mongodb+srv://employee_reports_system:Mohmmedali_777995591%23@cluster0.qocqjph.mongodb.net/employee_reports?retryWrites=true&w=majority"
